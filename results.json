@@ -1,0 +1,1433 @@
+{
+ "raw_shape": [
+  7043,
+  21
+ ],
+ "n_duplicate_ids": 0,
+ "n_null": 0,
+ "n_blank_totalcharges": 11,
+ "blank_tenure_values": [
+  0
+ ],
+ "blank_churn_values": {
+  "No": 11
+ },
+ "tenure_range": [
+  0,
+  72
+ ],
+ "monthly_range": [
+  18.25,
+  118.75
+ ],
+ "kpi": {
+  "customers": 7043,
+  "churned": 1869,
+  "retained": 5174,
+  "churn_rate": 26.54,
+  "mrr_total": 456116.6,
+  "mrr_churned": 139130.85,
+  "arpu": 64.76,
+  "arpu_churned": 74.44,
+  "arpu_retained": 61.27,
+  "avg_tenure": 32.37,
+  "avg_tenure_churned": 17.98,
+  "avg_tenure_retained": 37.57,
+  "median_tenure_churned": 10.0,
+  "median_tenure_retained": 38.0,
+  "ltv_churned": 2862926.9,
+  "total_revenue": 16056168.7,
+  "mrr_churn_share": 30.5,
+  "first_year_churn_share": 55.5,
+  "mtm_churn_share": 88.6
+ },
+ "describe": [
+  {
+   "index": "tenure",
+   "count": 7043.0,
+   "mean": 32.37,
+   "std": 24.56,
+   "min": 0.0,
+   "25%": 9.0,
+   "50%": 29.0,
+   "75%": 55.0,
+   "max": 72.0
+  },
+  {
+   "index": "MonthlyCharges",
+   "count": 7043.0,
+   "mean": 64.76,
+   "std": 30.09,
+   "min": 18.25,
+   "25%": 35.5,
+   "50%": 70.35,
+   "75%": 89.85,
+   "max": 118.75
+  },
+  {
+   "index": "TotalCharges",
+   "count": 7043.0,
+   "mean": 2279.73,
+   "std": 2266.79,
+   "min": 0.0,
+   "25%": 398.55,
+   "50%": 1394.55,
+   "75%": 3786.6,
+   "max": 8684.8
+  }
+ ],
+ "num_by_churn": {
+  "tenure_mean": {
+   "No": 37.57,
+   "Yes": 17.98
+  },
+  "tenure_median": {
+   "No": 38.0,
+   "Yes": 10.0
+  },
+  "MonthlyCharges_mean": {
+   "No": 61.27,
+   "Yes": 74.44
+  },
+  "MonthlyCharges_median": {
+   "No": 64.43,
+   "Yes": 79.65
+  },
+  "TotalCharges_mean": {
+   "No": 2549.91,
+   "Yes": 1531.8
+  },
+  "TotalCharges_median": {
+   "No": 1679.52,
+   "Yes": 703.55
+  }
+ },
+ "mw": {
+  "tenure": {
+   "U": 2515538.0,
+   "p": 2.419635517951866e-208,
+   "rank_biserial": -0.48,
+   "mean_churn": 17.98,
+   "mean_stay": 37.57
+  },
+  "MonthlyCharges": {
+   "U": 6003125.5,
+   "p": 3.311627651988585e-54,
+   "rank_biserial": 0.242,
+   "mean_churn": 74.44,
+   "mean_stay": 61.27
+  },
+  "TotalCharges": {
+   "U": 3381224.0,
+   "p": 5.685033866207314e-83,
+   "rank_biserial": -0.301,
+   "mean_churn": 1531.8,
+   "mean_stay": 2549.91
+  }
+ },
+ "corr": {
+  "tenure": {
+   "tenure": 1.0,
+   "MonthlyCharges": 0.248,
+   "TotalCharges": 0.826,
+   "NumAddons": 0.494,
+   "SeniorCitizen": 0.017,
+   "ChurnFlag": -0.352
+  },
+  "MonthlyCharges": {
+   "tenure": 0.248,
+   "MonthlyCharges": 1.0,
+   "TotalCharges": 0.651,
+   "NumAddons": 0.725,
+   "SeniorCitizen": 0.22,
+   "ChurnFlag": 0.193
+  },
+  "TotalCharges": {
+   "tenure": 0.826,
+   "MonthlyCharges": 0.651,
+   "TotalCharges": 1.0,
+   "NumAddons": 0.745,
+   "SeniorCitizen": 0.103,
+   "ChurnFlag": -0.198
+  },
+  "NumAddons": {
+   "tenure": 0.494,
+   "MonthlyCharges": 0.725,
+   "TotalCharges": 0.745,
+   "NumAddons": 1.0,
+   "SeniorCitizen": 0.067,
+   "ChurnFlag": -0.088
+  },
+  "SeniorCitizen": {
+   "tenure": 0.017,
+   "MonthlyCharges": 0.22,
+   "TotalCharges": 0.103,
+   "NumAddons": 0.067,
+   "SeniorCitizen": 1.0,
+   "ChurnFlag": 0.151
+  },
+  "ChurnFlag": {
+   "tenure": -0.352,
+   "MonthlyCharges": 0.193,
+   "TotalCharges": -0.198,
+   "NumAddons": -0.088,
+   "SeniorCitizen": 0.151,
+   "ChurnFlag": 1.0
+  }
+ },
+ "rates": {
+  "gender": [
+   {
+    "level": "Female",
+    "customers": 3488,
+    "churned": 939,
+    "churn_rate": 26.92,
+    "share": 49.52
+   },
+   {
+    "level": "Male",
+    "customers": 3555,
+    "churned": 930,
+    "churn_rate": 26.16,
+    "share": 50.48
+   }
+  ],
+  "SeniorCitizenTxt": [
+   {
+    "level": "No",
+    "customers": 5901,
+    "churned": 1393,
+    "churn_rate": 23.61,
+    "share": 83.79
+   },
+   {
+    "level": "Yes",
+    "customers": 1142,
+    "churned": 476,
+    "churn_rate": 41.68,
+    "share": 16.21
+   }
+  ],
+  "Partner": [
+   {
+    "level": "No",
+    "customers": 3641,
+    "churned": 1200,
+    "churn_rate": 32.96,
+    "share": 51.7
+   },
+   {
+    "level": "Yes",
+    "customers": 3402,
+    "churned": 669,
+    "churn_rate": 19.66,
+    "share": 48.3
+   }
+  ],
+  "Dependents": [
+   {
+    "level": "No",
+    "customers": 4933,
+    "churned": 1543,
+    "churn_rate": 31.28,
+    "share": 70.04
+   },
+   {
+    "level": "Yes",
+    "customers": 2110,
+    "churned": 326,
+    "churn_rate": 15.45,
+    "share": 29.96
+   }
+  ],
+  "PhoneService": [
+   {
+    "level": "No",
+    "customers": 682,
+    "churned": 170,
+    "churn_rate": 24.93,
+    "share": 9.68
+   },
+   {
+    "level": "Yes",
+    "customers": 6361,
+    "churned": 1699,
+    "churn_rate": 26.71,
+    "share": 90.32
+   }
+  ],
+  "MultipleLines": [
+   {
+    "level": "No",
+    "customers": 3390,
+    "churned": 849,
+    "churn_rate": 25.04,
+    "share": 48.13
+   },
+   {
+    "level": "No phone service",
+    "customers": 682,
+    "churned": 170,
+    "churn_rate": 24.93,
+    "share": 9.68
+   },
+   {
+    "level": "Yes",
+    "customers": 2971,
+    "churned": 850,
+    "churn_rate": 28.61,
+    "share": 42.18
+   }
+  ],
+  "InternetService": [
+   {
+    "level": "DSL",
+    "customers": 2421,
+    "churned": 459,
+    "churn_rate": 18.96,
+    "share": 34.37
+   },
+   {
+    "level": "Fiber optic",
+    "customers": 3096,
+    "churned": 1297,
+    "churn_rate": 41.89,
+    "share": 43.96
+   },
+   {
+    "level": "No",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   }
+  ],
+  "OnlineSecurity": [
+   {
+    "level": "No",
+    "customers": 3498,
+    "churned": 1461,
+    "churn_rate": 41.77,
+    "share": 49.67
+   },
+   {
+    "level": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   },
+   {
+    "level": "Yes",
+    "customers": 2019,
+    "churned": 295,
+    "churn_rate": 14.61,
+    "share": 28.67
+   }
+  ],
+  "OnlineBackup": [
+   {
+    "level": "No",
+    "customers": 3088,
+    "churned": 1233,
+    "churn_rate": 39.93,
+    "share": 43.84
+   },
+   {
+    "level": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   },
+   {
+    "level": "Yes",
+    "customers": 2429,
+    "churned": 523,
+    "churn_rate": 21.53,
+    "share": 34.49
+   }
+  ],
+  "DeviceProtection": [
+   {
+    "level": "No",
+    "customers": 3095,
+    "churned": 1211,
+    "churn_rate": 39.13,
+    "share": 43.94
+   },
+   {
+    "level": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   },
+   {
+    "level": "Yes",
+    "customers": 2422,
+    "churned": 545,
+    "churn_rate": 22.5,
+    "share": 34.39
+   }
+  ],
+  "TechSupport": [
+   {
+    "level": "No",
+    "customers": 3473,
+    "churned": 1446,
+    "churn_rate": 41.64,
+    "share": 49.31
+   },
+   {
+    "level": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   },
+   {
+    "level": "Yes",
+    "customers": 2044,
+    "churned": 310,
+    "churn_rate": 15.17,
+    "share": 29.02
+   }
+  ],
+  "StreamingTV": [
+   {
+    "level": "No",
+    "customers": 2810,
+    "churned": 942,
+    "churn_rate": 33.52,
+    "share": 39.9
+   },
+   {
+    "level": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   },
+   {
+    "level": "Yes",
+    "customers": 2707,
+    "churned": 814,
+    "churn_rate": 30.07,
+    "share": 38.44
+   }
+  ],
+  "StreamingMovies": [
+   {
+    "level": "No",
+    "customers": 2785,
+    "churned": 938,
+    "churn_rate": 33.68,
+    "share": 39.54
+   },
+   {
+    "level": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 7.4,
+    "share": 21.67
+   },
+   {
+    "level": "Yes",
+    "customers": 2732,
+    "churned": 818,
+    "churn_rate": 29.94,
+    "share": 38.79
+   }
+  ],
+  "Contract": [
+   {
+    "level": "Month-to-month",
+    "customers": 3875,
+    "churned": 1655,
+    "churn_rate": 42.71,
+    "share": 55.02
+   },
+   {
+    "level": "One year",
+    "customers": 1473,
+    "churned": 166,
+    "churn_rate": 11.27,
+    "share": 20.91
+   },
+   {
+    "level": "Two year",
+    "customers": 1695,
+    "churned": 48,
+    "churn_rate": 2.83,
+    "share": 24.07
+   }
+  ],
+  "PaperlessBilling": [
+   {
+    "level": "No",
+    "customers": 2872,
+    "churned": 469,
+    "churn_rate": 16.33,
+    "share": 40.78
+   },
+   {
+    "level": "Yes",
+    "customers": 4171,
+    "churned": 1400,
+    "churn_rate": 33.57,
+    "share": 59.22
+   }
+  ],
+  "PaymentMethod": [
+   {
+    "level": "Bank transfer (automatic)",
+    "customers": 1544,
+    "churned": 258,
+    "churn_rate": 16.71,
+    "share": 21.92
+   },
+   {
+    "level": "Credit card (automatic)",
+    "customers": 1522,
+    "churned": 232,
+    "churn_rate": 15.24,
+    "share": 21.61
+   },
+   {
+    "level": "Electronic check",
+    "customers": 2365,
+    "churned": 1071,
+    "churn_rate": 45.29,
+    "share": 33.58
+   },
+   {
+    "level": "Mailed check",
+    "customers": 1612,
+    "churned": 308,
+    "churn_rate": 19.11,
+    "share": 22.89
+   }
+  ],
+  "TenureBand": [
+   {
+    "level": "0-6",
+    "customers": 1481,
+    "churned": 784,
+    "churn_rate": 52.94,
+    "share": 21.03
+   },
+   {
+    "level": "7-12",
+    "customers": 705,
+    "churned": 253,
+    "churn_rate": 35.89,
+    "share": 10.01
+   },
+   {
+    "level": "13-24",
+    "customers": 1024,
+    "churned": 294,
+    "churn_rate": 28.71,
+    "share": 14.54
+   },
+   {
+    "level": "25-36",
+    "customers": 832,
+    "churned": 180,
+    "churn_rate": 21.63,
+    "share": 11.81
+   },
+   {
+    "level": "37-48",
+    "customers": 762,
+    "churned": 145,
+    "churn_rate": 19.03,
+    "share": 10.82
+   },
+   {
+    "level": "49-60",
+    "customers": 832,
+    "churned": 120,
+    "churn_rate": 14.42,
+    "share": 11.81
+   },
+   {
+    "level": "61-72",
+    "customers": 1407,
+    "churned": 93,
+    "churn_rate": 6.61,
+    "share": 19.98
+   }
+  ],
+  "ChargeBand": [
+   {
+    "level": "<= $35",
+    "customers": 1735,
+    "churned": 189,
+    "churn_rate": 10.89,
+    "share": 24.63
+   },
+   {
+    "level": "$35-70",
+    "customers": 1725,
+    "churned": 413,
+    "churn_rate": 23.94,
+    "share": 24.49
+   },
+   {
+    "level": "$70-90",
+    "customers": 1844,
+    "churned": 697,
+    "churn_rate": 37.8,
+    "share": 26.18
+   },
+   {
+    "level": "> $90",
+    "customers": 1739,
+    "churned": 570,
+    "churn_rate": 32.78,
+    "share": 24.69
+   }
+  ],
+  "NumAddons": [
+   {
+    "level": 0,
+    "customers": 2219,
+    "churned": 475,
+    "churn_rate": 21.41,
+    "share": 31.51
+   },
+   {
+    "level": 1,
+    "customers": 966,
+    "churned": 442,
+    "churn_rate": 45.76,
+    "share": 13.72
+   },
+   {
+    "level": 2,
+    "customers": 1033,
+    "churned": 370,
+    "churn_rate": 35.82,
+    "share": 14.67
+   },
+   {
+    "level": 3,
+    "customers": 1118,
+    "churned": 306,
+    "churn_rate": 27.37,
+    "share": 15.87
+   },
+   {
+    "level": 4,
+    "customers": 852,
+    "churned": 190,
+    "churn_rate": 22.3,
+    "share": 12.1
+   },
+   {
+    "level": 5,
+    "customers": 571,
+    "churned": 71,
+    "churn_rate": 12.43,
+    "share": 8.11
+   },
+   {
+    "level": 6,
+    "customers": 284,
+    "churned": 15,
+    "churn_rate": 5.28,
+    "share": 4.03
+   }
+  ],
+  "NumProtect": [
+   {
+    "level": 0,
+    "customers": 2793,
+    "churned": 831,
+    "churn_rate": 29.75,
+    "share": 39.66
+   },
+   {
+    "level": 1,
+    "customers": 1467,
+    "churned": 570,
+    "churn_rate": 38.85,
+    "share": 20.83
+   },
+   {
+    "level": 2,
+    "customers": 1372,
+    "churned": 326,
+    "churn_rate": 23.76,
+    "share": 19.48
+   },
+   {
+    "level": 3,
+    "customers": 941,
+    "churned": 117,
+    "churn_rate": 12.43,
+    "share": 13.36
+   },
+   {
+    "level": 4,
+    "customers": 470,
+    "churned": 25,
+    "churn_rate": 5.32,
+    "share": 6.67
+   }
+  ]
+ },
+ "chi": [
+  {
+   "feature": "Contract",
+   "chi2": 1184.6,
+   "dof": 2,
+   "p": 5.863038300673391e-258,
+   "cramers_v": 0.41
+  },
+  {
+   "feature": "TenureBand",
+   "chi2": 945.09,
+   "dof": 6,
+   "p": 6.709672404092535e-201,
+   "cramers_v": 0.366
+  },
+  {
+   "feature": "OnlineSecurity",
+   "chi2": 850.0,
+   "dof": 2,
+   "p": 2.661149635176552e-185,
+   "cramers_v": 0.347
+  },
+  {
+   "feature": "TechSupport",
+   "chi2": 828.2,
+   "dof": 2,
+   "p": 1.4430840279998987e-180,
+   "cramers_v": 0.343
+  },
+  {
+   "feature": "InternetService",
+   "chi2": 732.31,
+   "dof": 2,
+   "p": 9.571788222840544e-160,
+   "cramers_v": 0.322
+  },
+  {
+   "feature": "PaymentMethod",
+   "chi2": 648.14,
+   "dof": 3,
+   "p": 3.6823546520097993e-140,
+   "cramers_v": 0.303
+  },
+  {
+   "feature": "OnlineBackup",
+   "chi2": 601.81,
+   "dof": 2,
+   "p": 2.0797592160864276e-131,
+   "cramers_v": 0.292
+  },
+  {
+   "feature": "DeviceProtection",
+   "chi2": 558.42,
+   "dof": 2,
+   "p": 5.505219496457244e-122,
+   "cramers_v": 0.282
+  },
+  {
+   "feature": "ChargeBand",
+   "chi2": 378.45,
+   "dof": 3,
+   "p": 1.0301180833952599e-81,
+   "cramers_v": 0.232
+  },
+  {
+   "feature": "StreamingTV",
+   "chi2": 374.2,
+   "dof": 2,
+   "p": 5.528994485739183e-82,
+   "cramers_v": 0.231
+  },
+  {
+   "feature": "StreamingMovies",
+   "chi2": 375.66,
+   "dof": 2,
+   "p": 2.667756755723681e-82,
+   "cramers_v": 0.231
+  },
+  {
+   "feature": "PaperlessBilling",
+   "chi2": 258.28,
+   "dof": 1,
+   "p": 4.073354668665985e-58,
+   "cramers_v": 0.191
+  },
+  {
+   "feature": "Dependents",
+   "chi2": 189.13,
+   "dof": 1,
+   "p": 4.9249216612154196e-43,
+   "cramers_v": 0.164
+  },
+  {
+   "feature": "SeniorCitizenTxt",
+   "chi2": 159.43,
+   "dof": 1,
+   "p": 1.510066805092378e-36,
+   "cramers_v": 0.15
+  },
+  {
+   "feature": "Partner",
+   "chi2": 158.73,
+   "dof": 1,
+   "p": 2.1399113440759935e-36,
+   "cramers_v": 0.15
+  },
+  {
+   "feature": "MultipleLines",
+   "chi2": 11.33,
+   "dof": 2,
+   "p": 0.0034643829548773,
+   "cramers_v": 0.04
+  },
+  {
+   "feature": "PhoneService",
+   "chi2": 0.92,
+   "dof": 1,
+   "p": 0.3387825358066928,
+   "cramers_v": 0.011
+  },
+  {
+   "feature": "gender",
+   "chi2": 0.48,
+   "dof": 1,
+   "p": 0.48657873605618596,
+   "cramers_v": 0.008
+  }
+ ],
+ "contract_tenure": {
+  "rate": {
+   "0-6": {
+    "Month-to-month": 55.2,
+    "One year": 10.3,
+    "Two year": 0.0
+   },
+   "7-12": {
+    "Month-to-month": 42.0,
+    "One year": 10.6,
+    "Two year": 0.0
+   },
+   "13-24": {
+    "Month-to-month": 37.7,
+    "One year": 8.1,
+    "Two year": 0.0
+   },
+   "25-36": {
+    "Month-to-month": 32.5,
+    "One year": 8.0,
+    "Two year": 2.1
+   },
+   "37-48": {
+    "Month-to-month": 33.5,
+    "One year": 13.1,
+    "Two year": 2.2
+   },
+   "49-60": {
+    "Month-to-month": 27.8,
+    "One year": 13.7,
+    "Two year": 4.0
+   },
+   "61-72": {
+    "Month-to-month": 22.2,
+    "One year": 12.1,
+    "Two year": 3.1
+   }
+  },
+  "count": {
+   "0-6": {
+    "Month-to-month": 1413,
+    "One year": 39,
+    "Two year": 29
+   },
+   "7-12": {
+    "Month-to-month": 581,
+    "One year": 85,
+    "Two year": 39
+   },
+   "13-24": {
+    "Month-to-month": 737,
+    "One year": 197,
+    "Two year": 90
+   },
+   "25-36": {
+    "Month-to-month": 486,
+    "One year": 250,
+    "Two year": 96
+   },
+   "37-48": {
+    "Month-to-month": 316,
+    "One year": 268,
+    "Two year": 178
+   },
+   "49-60": {
+    "Month-to-month": 234,
+    "One year": 321,
+    "Two year": 277
+   },
+   "61-72": {
+    "Month-to-month": 108,
+    "One year": 313,
+    "Two year": 986
+   }
+  }
+ },
+ "internet_contract": {
+  "Month-to-month": {
+   "DSL": 32.2,
+   "Fiber optic": 54.6,
+   "No": 18.9
+  },
+  "One year": {
+   "DSL": 9.3,
+   "Fiber optic": 19.3,
+   "No": 2.5
+  },
+  "Two year": {
+   "DSL": 1.9,
+   "Fiber optic": 7.2,
+   "No": 0.8
+  }
+ },
+ "toxic_combo": {
+  "customers": 1307,
+  "churn_rate": 60.4,
+  "share_of_churners": 42.2
+ },
+ "fiber_price": {
+  "DSL": 58.1,
+  "Fiber optic": 91.5,
+  "No": 21.08
+ },
+ "sql": {
+  "q1_overall": {
+   "query": "SELECT COUNT(*) AS customers,\n       SUM(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END) AS churned,\n       ROUND(100.0 * AVG(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END), 2) AS churn_rate_pct\nFROM customers;",
+   "columns": [
+    "customers",
+    "churned",
+    "churn_rate_pct"
+   ],
+   "rows": [
+    [
+     7043.0,
+     1869.0,
+     26.54
+    ]
+   ]
+  },
+  "q2_contract": {
+   "query": "SELECT Contract,\n       COUNT(*) AS customers,\n       SUM(ChurnFlag) AS churned,\n       ROUND(100.0 * AVG(ChurnFlag), 2) AS churn_rate_pct,\n       ROUND(AVG(MonthlyCharges), 2) AS avg_monthly\nFROM customers\nGROUP BY Contract\nORDER BY churn_rate_pct DESC;",
+   "columns": [
+    "Contract",
+    "customers",
+    "churned",
+    "churn_rate_pct",
+    "avg_monthly"
+   ],
+   "rows": [
+    [
+     "Month-to-month",
+     3875,
+     1655,
+     42.71,
+     66.4
+    ],
+    [
+     "One year",
+     1473,
+     166,
+     11.27,
+     65.05
+    ],
+    [
+     "Two year",
+     1695,
+     48,
+     2.83,
+     60.77
+    ]
+   ]
+  },
+  "q3_tenure": {
+   "query": "SELECT CASE\n         WHEN tenure <= 12 THEN '0-12 months'\n         WHEN tenure <= 24 THEN '13-24 months'\n         WHEN tenure <= 48 THEN '25-48 months'\n         ELSE '49-72 months' END AS tenure_group,\n       COUNT(*) AS customers,\n       ROUND(100.0 * AVG(ChurnFlag), 2) AS churn_rate_pct\nFROM customers\nGROUP BY tenure_group\nORDER BY MIN(tenure);",
+   "columns": [
+    "tenure_group",
+    "customers",
+    "churn_rate_pct"
+   ],
+   "rows": [
+    [
+     "0-12 months",
+     2186,
+     47.44
+    ],
+    [
+     "13-24 months",
+     1024,
+     28.71
+    ],
+    [
+     "25-48 months",
+     1594,
+     20.39
+    ],
+    [
+     "49-72 months",
+     2239,
+     9.51
+    ]
+   ]
+  },
+  "q4_payment": {
+   "query": "SELECT PaymentMethod,\n       COUNT(*) AS customers,\n       ROUND(100.0 * AVG(ChurnFlag), 2) AS churn_rate_pct\nFROM customers\nGROUP BY PaymentMethod\nORDER BY churn_rate_pct DESC;",
+   "columns": [
+    "PaymentMethod",
+    "customers",
+    "churn_rate_pct"
+   ],
+   "rows": [
+    [
+     "Electronic check",
+     2365,
+     45.29
+    ],
+    [
+     "Mailed check",
+     1612,
+     19.11
+    ],
+    [
+     "Bank transfer (automatic)",
+     1544,
+     16.71
+    ],
+    [
+     "Credit card (automatic)",
+     1522,
+     15.24
+    ]
+   ]
+  },
+  "q5_revenue": {
+   "query": "SELECT Churn,\n       COUNT(*) AS customers,\n       ROUND(SUM(MonthlyCharges), 2) AS monthly_revenue,\n       ROUND(100.0 * SUM(MonthlyCharges) /\n             (SELECT SUM(MonthlyCharges) FROM customers), 2) AS revenue_share_pct\nFROM customers\nGROUP BY Churn;",
+   "columns": [
+    "Churn",
+    "customers",
+    "monthly_revenue",
+    "revenue_share_pct"
+   ],
+   "rows": [
+    [
+     "No",
+     5174,
+     316985.75,
+     69.5
+    ],
+    [
+     "Yes",
+     1869,
+     139130.85,
+     30.5
+    ]
+   ]
+  },
+  "q6_support": {
+   "query": "SELECT InternetService, TechSupport,\n       COUNT(*) AS customers,\n       ROUND(100.0 * AVG(ChurnFlag), 2) AS churn_rate_pct\nFROM customers\nWHERE InternetService <> 'No'\nGROUP BY InternetService, TechSupport\nORDER BY InternetService, TechSupport;",
+   "columns": [
+    "InternetService",
+    "TechSupport",
+    "customers",
+    "churn_rate_pct"
+   ],
+   "rows": [
+    [
+     "DSL",
+     "No",
+     1243,
+     27.76
+    ],
+    [
+     "DSL",
+     "Yes",
+     1178,
+     9.68
+    ],
+    [
+     "Fiber optic",
+     "No",
+     2230,
+     49.37
+    ],
+    [
+     "Fiber optic",
+     "Yes",
+     866,
+     22.63
+    ]
+   ]
+  },
+  "q7_highrisk": {
+   "query": "WITH flagged AS (\n  SELECT customerID, ChurnFlag, MonthlyCharges,\n         (CASE WHEN Contract = 'Month-to-month' THEN 1 ELSE 0 END\n        + CASE WHEN tenure <= 12 THEN 1 ELSE 0 END\n        + CASE WHEN InternetService = 'Fiber optic' THEN 1 ELSE 0 END\n        + CASE WHEN PaymentMethod = 'Electronic check' THEN 1 ELSE 0 END\n        + CASE WHEN TechSupport = 'No' THEN 1 ELSE 0 END) AS risk_flags\n  FROM customers)\nSELECT risk_flags,\n       COUNT(*) AS customers,\n       ROUND(100.0 * AVG(ChurnFlag), 2) AS churn_rate_pct,\n       ROUND(SUM(MonthlyCharges), 2) AS monthly_revenue\nFROM flagged\nGROUP BY risk_flags\nORDER BY risk_flags;",
+   "columns": [
+    "risk_flags",
+    "customers",
+    "churn_rate_pct",
+    "monthly_revenue"
+   ],
+   "rows": [
+    [
+     0.0,
+     1539.0,
+     2.53,
+     67070.75
+    ],
+    [
+     1.0,
+     1186.0,
+     7.34,
+     79228.4
+    ],
+    [
+     2.0,
+     1390.0,
+     18.99,
+     85958.15
+    ],
+    [
+     3.0,
+     1272.0,
+     35.46,
+     92130.3
+    ],
+    [
+     4.0,
+     1067.0,
+     56.42,
+     83587.75
+    ],
+    [
+     5.0,
+     589.0,
+     72.33,
+     48141.25
+    ]
+   ]
+  },
+  "q8_window": {
+   "query": "SELECT Contract, InternetService,\n       ROUND(100.0 * AVG(ChurnFlag), 2) AS churn_rate_pct,\n       RANK() OVER (ORDER BY AVG(ChurnFlag) DESC) AS risk_rank\nFROM customers\nGROUP BY Contract, InternetService\nORDER BY risk_rank\nLIMIT 5;",
+   "columns": [
+    "Contract",
+    "InternetService",
+    "churn_rate_pct",
+    "risk_rank"
+   ],
+   "rows": [
+    [
+     "Month-to-month",
+     "Fiber optic",
+     54.61,
+     1
+    ],
+    [
+     "Month-to-month",
+     "DSL",
+     32.22,
+     2
+    ],
+    [
+     "One year",
+     "Fiber optic",
+     19.29,
+     3
+    ],
+    [
+     "Month-to-month",
+     "No",
+     18.89,
+     4
+    ],
+    [
+     "One year",
+     "DSL",
+     9.3,
+     5
+    ]
+   ]
+  }
+ },
+ "n_features": 22,
+ "split": {
+  "train": 5282,
+  "test": 1761,
+  "train_rate": 26.54,
+  "test_rate": 26.52
+ },
+ "models": {
+  "Logistic Regression": {
+   "accuracy": 0.8007,
+   "precision": 0.6465,
+   "recall": 0.5482,
+   "f1": 0.5933,
+   "auc": 0.8445,
+   "cm": [
+    [
+     1154,
+     140
+    ],
+    [
+     211,
+     256
+    ]
+   ]
+  },
+  "Decision Tree (depth 4)": {
+   "accuracy": 0.7791,
+   "precision": 0.6054,
+   "recall": 0.4797,
+   "f1": 0.5352,
+   "auc": 0.8187,
+   "cm": [
+    [
+     1148,
+     146
+    ],
+    [
+     243,
+     224
+    ]
+   ]
+  },
+  "Random Forest": {
+   "accuracy": 0.7973,
+   "precision": 0.673,
+   "recall": 0.4582,
+   "f1": 0.5452,
+   "auc": 0.8461,
+   "cm": [
+    [
+     1190,
+     104
+    ],
+    [
+     253,
+     214
+    ]
+   ]
+  }
+ },
+ "baseline_accuracy": 0.7348,
+ "lr_coef": {
+  "tenure": -0.788,
+  "MonthlyCharges": -0.735,
+  "InternetService_No": -0.611,
+  "Contract_Two year": -0.555,
+  "Contract_One year": -0.285,
+  "OnlineSecurity_Yes": -0.128,
+  "Dependents_Yes": -0.106,
+  "TechSupport_Yes": -0.106,
+  "PaymentMethod_Credit card (automatic)": -0.011,
+  "OnlineBackup_Yes": -0.01,
+  "Partner_Yes": -0.003,
+  "gender_Male": 0.004,
+  "PhoneService_Yes": 0.029,
+  "DeviceProtection_Yes": 0.054,
+  "PaymentMethod_Mailed check": 0.055,
+  "SeniorCitizen_Yes": 0.067,
+  "PaymentMethod_Electronic check": 0.169,
+  "PaperlessBilling_Yes": 0.198,
+  "MultipleLines_Yes": 0.215,
+  "StreamingTV_Yes": 0.243,
+  "StreamingMovies_Yes": 0.271,
+  "InternetService_Fiber optic": 0.743
+ },
+ "rf_importance": {
+  "tenure": 0.2616,
+  "InternetService_Fiber optic": 0.1162,
+  "MonthlyCharges": 0.1145,
+  "Contract_Two year": 0.1002,
+  "PaymentMethod_Electronic check": 0.0848,
+  "Contract_One year": 0.0559,
+  "InternetService_No": 0.0446,
+  "OnlineSecurity_Yes": 0.0394,
+  "TechSupport_Yes": 0.0323,
+  "PaperlessBilling_Yes": 0.0316,
+  "OnlineBackup_Yes": 0.0163,
+  "Dependents_Yes": 0.0129
+ },
+ "tree_text": "|--- tenure <= 10.5\n|   |--- InternetService_Fiber optic <= 0.5\n|   |   |--- InternetService_No <= 0.5\n|   |   |   |--- MonthlyCharges <= 55.4\n|   |   |   |   |--- class: 0\n|   |   |   |--- MonthlyCharges >  55.4\n|   |   |   |   |--- class: 0\n|   |   |--- InternetService_No >  0.5\n|   |   |   |--- tenure <= 1.5\n|   |   |   |   |--- class: 0\n|   |   |   |--- tenure >  1.5\n|   |   |   |   |--- class: 0\n|   |--- InternetService_Fiber optic >  0.5\n|   |   |--- tenure <= 1.5\n|   |   |   |--- MonthlyCharges <= 75.7\n|   |   |   |   |--- class: 1\n|   |   |   |--- MonthlyCharges >  75.7\n|   |   |   |   |--- class: 1\n|   |   |--- tenure >  1.5\n|   |   |   |--- MonthlyCharges <= 75.7\n|   |   |   |   |--- class: 1\n|   |   |   |--- MonthlyCharges >  75.7\n|   |   |   |   |--- class: 1\n|--- tenure >  10.5\n|   |--- InternetService_Fiber optic <= 0.5\n|   |   |--- Contract_Two year <= 0.5\n|   |   |   |--- Contract_One year <= 0.5\n|   |   |   |   |--- class: 0\n|   |   |   |--- Contract_One year >  0.5\n|   |   |   |   |--- class: 0\n|   |   |--- Contract_Two year >  0.5\n|   |   |   |--- PaymentMethod_Electronic check <= 0.5\n|   |   |   |   |--- class: 0\n|   |   |   |--- PaymentMethod_Electronic check >  0.5\n|   |   |   |   |--- class: 0\n|   |--- InternetService_Fiber optic >  0.5\n|   |   |--- tenure <= 43.5\n|   |   |   |--- PaymentMethod_Electronic check <= 0.5\n|   |   |   |   |--- class: 0\n|   |   |   |--- PaymentMethod_Electronic check >  0.5\n|   |   |   |   |--- class: 1\n|   |   |--- tenure >  43.5\n|   |   |   |--- Contract_Two year <= 0.5\n|   |   |   |   |--- class: 0\n|   |   |   |--- Contract_Two year >  0.5\n|   |   |   |   |--- class: 0\n",
+ "lr_thresholds": [
+  {
+   "t": 0.3,
+   "precision": 0.532,
+   "recall": 0.752,
+   "f1": 0.623,
+   "flagged": 660
+  },
+  {
+   "t": 0.4,
+   "precision": 0.581,
+   "recall": 0.675,
+   "f1": 0.624,
+   "flagged": 542
+  },
+  {
+   "t": 0.5,
+   "precision": 0.646,
+   "recall": 0.548,
+   "f1": 0.593,
+   "flagged": 396
+  }
+ ],
+ "oof_auc": 0.8431,
+ "tiers": [
+  {
+   "RiskTier": "Low",
+   "customers": 2620,
+   "churned": 103,
+   "avg_score": 0.04,
+   "avg_tenure": 51.66,
+   "avg_monthly": 55.76,
+   "mrr": 146084.0,
+   "churn_rate": 3.93,
+   "share": 37.2,
+   "share_churners": 5.51,
+   "mtm_share": 4.81,
+   "fiber_share": 19.35
+  },
+  {
+   "RiskTier": "Moderate",
+   "customers": 1789,
+   "churned": 347,
+   "avg_score": 0.19,
+   "avg_tenure": 29.06,
+   "avg_monthly": 60.47,
+   "mrr": 108185.4,
+   "churn_rate": 19.4,
+   "share": 25.4,
+   "share_churners": 18.57,
+   "mtm_share": 66.8,
+   "fiber_share": 35.55
+  },
+  {
+   "RiskTier": "High",
+   "customers": 1081,
+   "churned": 407,
+   "avg_score": 0.39,
+   "avg_tenure": 21.36,
+   "avg_monthly": 69.66,
+   "mrr": 75306.55,
+   "churn_rate": 37.65,
+   "share": 15.35,
+   "share_churners": 21.78,
+   "mtm_share": 93.25,
+   "fiber_share": 50.97
+  },
+  {
+   "RiskTier": "Critical",
+   "customers": 1553,
+   "churned": 1012,
+   "avg_score": 0.65,
+   "avg_tenure": 11.3,
+   "avg_monthly": 81.48,
+   "mrr": 126540.65,
+   "churn_rate": 65.16,
+   "share": 22.05,
+   "share_churners": 54.15,
+   "mtm_share": 99.55,
+   "fiber_share": 90.28
+  }
+ ],
+ "active_hc": {
+  "customers": 1215,
+  "mrr": 91552.6
+ },
+ "rev_lost_contract": {
+  "Month-to-month": 120847.1,
+  "One year": 14118.45,
+  "Two year": 4165.3
+ },
+ "rules": [
+  {
+   "rule": "R1: tenure <= 10 and Fiber optic",
+   "customers": 838,
+   "churn_rate": 71.2,
+   "share_churners": 31.9
+  },
+  {
+   "rule": "R2: tenure 11-43, Fiber optic, Electronic check",
+   "customers": 612,
+   "churn_rate": 52.3,
+   "share_churners": 17.1
+  },
+  {
+   "rule": "R3: tenure <= 10, not Fiber optic",
+   "customers": 1132,
+   "churn_rate": 32.8,
+   "share_churners": 19.9
+  },
+  {
+   "rule": "R4: tenure > 10, not Fiber optic",
+   "customers": 2815,
+   "churn_rate": 7.1,
+   "share_churners": 10.8
+  },
+  {
+   "rule": "R5: Two-year contract (any)",
+   "customers": 1695,
+   "churn_rate": 2.8,
+   "share_churners": 2.6
+  }
+ ],
+ "senior_mtm": 70.7,
+ "nonsenior_mtm": 52.0,
+ "echeck_mtm": 78.2,
+ "paperless_echeck": 41.8,
+ "fiber_mtm_rate": 54.6,
+ "churn_month1": {
+  "customers": 613,
+  "rate": 62.0
+ },
+ "extra": {
+  "inet_n": 5517,
+  "inet_protect": {
+   "0": [
+    1267,
+    56.67
+   ],
+   "1": [
+    1467,
+    38.85
+   ],
+   "2": [
+    1372,
+    23.76
+   ],
+   "3": [
+    941,
+    12.43
+   ],
+   "4": [
+    470,
+    5.32
+   ]
+  },
+  "senior_fiber": 72.8,
+  "nonsenior_fiber": 38.4,
+  "echeck_share_churners": 57.3,
+  "fiber_share_churners": 69.4,
+  "auto_pay_rate": 15.98,
+  "churned_first6_share": 41.9,
+  "mtm_active_customers": 2220
+ }
+}
