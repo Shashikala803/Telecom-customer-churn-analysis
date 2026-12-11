@@ -33,15 +33,6 @@ This project answers those questions on the [Telco Customer Churn dataset](https
 
 Gender (p = 0.487) and phone service (p = 0.339) have **no** significant association with churn.
 
-<p align="center">
-  <img src="outputs/figures/f02_contract.png" width="48%">
-  <img src="outputs/figures/f04_tenure_rate.png" width="48%">
-</p>
-<p align="center">
-  <img src="outputs/figures/f12_heatmap.png" width="48%">
-  <img src="outputs/figures/f09_addons.png" width="48%">
-</p>
-
 ### Churn-risk segments (out-of-fold logistic regression scores)
 
 | Tier | Score | Customers | Actual churn rate | Share of all churners |
@@ -51,7 +42,6 @@ Gender (p = 0.487) and phone service (p = 0.339) have **no** significant associa
 | High | 0.30–0.50 | 1,081 | 37.6% | 21.8% |
 | Critical | ≥ 0.50 | 1,553 | 65.2% | 54.1% |
 
-<p align="center"><img src="outputs/figures/f18_tiers.png" width="70%"></p>
 
 ### Model performance (hold-out test set, n = 1,761)
 
