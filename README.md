@@ -5,7 +5,7 @@ This project answers those questions on the [Telco Customer Churn dataset](https
 
 **Topics:** Database Management Systems (DBMS) · Data Analysis
 
-📄 **Full report:** [`report/Telecom_Customer_Churn_Analysis_Report.pdf`](report/Telecom_Customer_Churn_Analysis_Report.pdf) (editable Word version in the same folder)
+ **Full report:** [`report/Telecom_Customer_Churn_Analysis_Report.pdf`](report/Telecom_Customer_Churn_Analysis_Report.pdf) (editable Word version in the same folder)
 
 ---
 
